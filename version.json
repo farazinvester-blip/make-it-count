@@ -1,5 +1,5 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "New bottom bar and smooth animations."
+  "versionCode": 12,
+  "versionName": "2.1",
+  "notes": "Smooth themed pickers, checkboxes and sections."
 }
